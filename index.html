@@ -1,0 +1,542 @@
+<!DOCTYPE html>
+<html lang="nl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Piloot Selectie Voorbereiding | Oefen voor de Vliegschool Selectie</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+</head>
+<body>
+    <div class="disclaimer-banner" id="disclaimerBanner">
+        <div class="container disclaimer-inner">
+            <p>
+                <strong>Disclaimer:</strong> Dit is een onafhankelijke oefentool, niet verbonden aan enige vliegschool, selectie-instelling of testuitgever.
+                Alle oefenmateriaal is zelfgemaakte, originele content gebaseerd op algemene cognitieve vaardigheden.
+                Onze oefeningen zijn <em>geen</em> replica's van beschermde tests. Gebruik dit als aanvulling op je voorbereiding.
+            </p>
+            <button class="disclaimer-close" id="disclaimerClose" aria-label="Sluiten">&times;</button>
+        </div>
+    </div>
+
+    <nav class="navbar" id="navbar">
+        <div class="nav-container">
+            <a href="#" class="nav-logo">
+                <span class="logo-icon">✈</span> SkySelect Prep
+            </a>
+            <ul class="nav-links">
+                <li><a href="#proces">Selectieproces</a></li>
+                <li><a href="#voorselectie-detail">Voorselectie</a></li>
+                <li><a href="#oefenen">Oefenen</a></li>
+                <li><a href="#resultaten">Resultaten</a></li>
+                <li><a href="#tips">Tips</a></li>
+            </ul>
+            <button class="nav-toggle" id="navToggle" aria-label="Menu">
+                <span></span><span></span><span></span>
+            </button>
+        </div>
+    </nav>
+
+    <header class="hero" id="hero">
+        <div class="hero-bg"></div>
+        <div class="hero-content">
+            <span class="hero-badge">Onafhankelijke Oefentool</span>
+            <h1>Bereid je voor op de <span class="gradient-text">Pilotenselectie</span></h1>
+            <p class="hero-subtitle">
+                Oefen interactief met technisch inzicht, reactietesten, planningsopdrachten
+                en meer. Train de vaardigheden die bij vliegschoolselecties worden getest.
+            </p>
+            <div class="hero-actions">
+                <a href="#oefenen" class="btn btn-primary">Start met oefenen</a>
+                <a href="#proces" class="btn btn-outline">Bekijk het proces</a>
+            </div>
+            <div class="hero-stats">
+                <div class="stat">
+                    <span class="stat-number">4</span>
+                    <span class="stat-label">Selectiefasen</span>
+                </div>
+                <div class="stat">
+                    <span class="stat-number">140+</span>
+                    <span class="stat-label">Oefenvragen</span>
+                </div>
+                <div class="stat">
+                    <span class="stat-number">7</span>
+                    <span class="stat-label">Testcategorieën</span>
+                </div>
+            </div>
+        </div>
+    </header>
+
+    <section class="section" id="proces">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-badge">Het Traject</span>
+                <h2>Typische Pilotenselectie</h2>
+                <p>Vliegschoolselecties bestaan doorgaans uit meerdere fasen. Hieronder een overzicht van veelvoorkomende onderdelen, gebaseerd op publiek beschikbare informatie.</p>
+            </div>
+
+            <div class="timeline">
+                <div class="timeline-item">
+                    <div class="timeline-marker"><span>0</span></div>
+                    <div class="timeline-content">
+                        <div class="phase-card">
+                            <span class="phase-tag tag-pre">Voorselectie</span>
+                            <h3>Voorselectie / Screening</h3>
+                            <p>Eerste stap in veel selectietrajecten. Duurt doorgaans enkele uren en test je basisgeschiktheid.</p>
+                            <ul class="phase-items">
+                                <li>Reactie &amp; coördinatie</li>
+                                <li>Technisch inzicht</li>
+                                <li>Planningsvermogen</li>
+                                <li>Persoonlijkheidsvragenlijsten</li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+                <div class="timeline-item">
+                    <div class="timeline-marker"><span>1</span></div>
+                    <div class="timeline-content">
+                        <div class="phase-card">
+                            <span class="phase-tag tag-fase1">Fase 1 — Capaciteiten</span>
+                            <h3>Intellectueel Capaciteitenonderzoek</h3>
+                            <p>Test je intellectuele vaardigheden die relevant zijn voor het pilotenvak.</p>
+                            <ul class="phase-items">
+                                <li>Technisch inzicht</li>
+                                <li>Ruimtelijk inzicht</li>
+                                <li>Rekenvaardigheid</li>
+                                <li>Planningsopdrachten</li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+                <div class="timeline-item">
+                    <div class="timeline-marker"><span>2</span></div>
+                    <div class="timeline-content">
+                        <div class="phase-card">
+                            <span class="phase-tag tag-fase2">Fase 2 — Sensomotoriek</span>
+                            <h3>Sensomotorisch Onderzoek</h3>
+                            <p>Test je neuro-sensomotorische vaardigheden en coördinatie.</p>
+                            <ul class="phase-items">
+                                <li>Hand-oog coördinatie</li>
+                                <li>Multitasking</li>
+                                <li>Reactiesnelheid</li>
+                                <li>Oog-hand-voet coördinatie</li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+                <div class="timeline-item">
+                    <div class="timeline-marker"><span>3</span></div>
+                    <div class="timeline-content">
+                        <div class="phase-card">
+                            <span class="phase-tag tag-fase3">Fase 3 — Competenties</span>
+                            <h3>Competentie-evaluatie</h3>
+                            <p>Psychologische evaluatie van je competenties als toekomstig piloot.</p>
+                            <ul class="phase-items">
+                                <li>Groepsopdrachten</li>
+                                <li>Psychologisch interview</li>
+                                <li>Persoonlijkheidstests</li>
+                                <li>Motivatiegesprek</li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+                <div class="timeline-item">
+                    <div class="timeline-marker"><span>4</span></div>
+                    <div class="timeline-content">
+                        <div class="phase-card">
+                            <span class="phase-tag tag-fase4">Fase 4 — Eindgesprek</span>
+                            <h3>Selectiecommissie</h3>
+                            <p>Het laatste eindoordeel door de selectiecommissie.</p>
+                            <ul class="phase-items">
+                                <li>Eindgesprek</li>
+                                <li>Totaalbeoordeling</li>
+                                <li>Definitieve selectie</li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="section section-dark" id="voorselectie-detail">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-badge">Vaardigheden</span>
+                <h2>Wat wordt er getest?</h2>
+                <p>Pilotenselecties toetsen uiteenlopende vaardigheden. Hieronder de categorieën waar je op kunt oefenen.</p>
+            </div>
+
+            <div class="detail-grid">
+                <div class="detail-card">
+                    <div class="detail-icon">🎯</div>
+                    <h3>Reactiesnelheid &amp; Aandacht</h3>
+                    <p>Piloten moeten snel en accuraat reageren op meerdere signalen tegelijk.
+                    Denk aan visuele en auditieve prikkels die gelijktijdig verwerkt moeten worden.
+                    Dit weerspiegelt de multitasking in een cockpit.</p>
+                    <span class="detail-meta">Sensomotorisch</span>
+                </div>
+                <div class="detail-card">
+                    <div class="detail-icon">🦶</div>
+                    <h3>Coördinatie</h3>
+                    <p>Het vermogen om handen en voeten onafhankelijk en gecoördineerd te bewegen
+                    is essentieel voor het besturen van een vliegtuig — denk aan stuurknuppel
+                    en roerpedalen tegelijkertijd.</p>
+                    <span class="detail-meta">Sensomotorisch</span>
+                </div>
+                <div class="detail-card">
+                    <div class="detail-icon">🔧</div>
+                    <h3>Technisch/Mechanisch Inzicht</h3>
+                    <p>Begrip van mechanische principes zoals tandwielen, katrollen,
+                    hefbomen en krachtoverbrenging. Helpt bij het begrijpen hoe
+                    systemen in een vliegtuig werken.</p>
+                    <span class="detail-meta">Intellectueel</span>
+                </div>
+                <div class="detail-card">
+                    <div class="detail-icon">📅</div>
+                    <h3>Planningsvermogen</h3>
+                    <p>Werkplanningen maken die voldoen aan meerdere regels en beperkingen.
+                    Test je analytisch denkvermogen en het systematisch oplossen
+                    van complexe puzzels.</p>
+                    <span class="detail-meta">Intellectueel</span>
+                </div>
+                <div class="detail-card">
+                    <div class="detail-icon">📐</div>
+                    <h3>Rekenvaardigheid &amp; Logica</h3>
+                    <p>Snelle berekeningen, eenheden omrekenen en logisch redeneren.
+                    In de luchtvaart werk je constant met getallen — snelheid, hoogte,
+                    brandstof, tijd.</p>
+                    <span class="detail-meta">Intellectueel</span>
+                </div>
+                <div class="detail-card">
+                    <div class="detail-icon">🧊</div>
+                    <h3>Ruimtelijk Inzicht</h3>
+                    <p>Mentaal roteren van objecten, navigeren op basis van kompasrichtingen
+                    en het begrijpen van 3D-ruimte. Cruciaal voor oriëntatie
+                    tijdens het vliegen.</p>
+                    <span class="detail-meta">Intellectueel</span>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="section" id="oefenen">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-badge">Interactief</span>
+                <h2>Oefentesten</h2>
+                <p>Kies een categorie en begin met oefenen. Elke test heeft een timer — oefen het werken onder tijdsdruk. Dit zijn eigen oefeningen, geen kopieën van bestaande tests.</p>
+            </div>
+
+            <div class="test-categories">
+                <button class="category-card active" data-test="technisch">
+                    <div class="category-icon">⚙️</div>
+                    <h3>Technisch Inzicht</h3>
+                    <p>Tandwielen, hefbomen, katrollen en mechanica</p>
+                    <span class="category-count" id="count-technisch"></span>
+                </button>
+                <button class="category-card" data-test="wiskunde">
+                    <div class="category-icon">📐</div>
+                    <h3>Wiskunde &amp; Natuurkunde</h3>
+                    <p>Rekenvaardigheid, eenheden en formules</p>
+                    <span class="category-count" id="count-wiskunde"></span>
+                </button>
+                <button class="category-card" data-test="ruimtelijk">
+                    <div class="category-icon">🧊</div>
+                    <h3>Ruimtelijk Inzicht</h3>
+                    <p>Rotaties, spiegelingen en 3D-patronen</p>
+                    <span class="category-count" id="count-ruimtelijk"></span>
+                </button>
+                <button class="category-card" data-test="cijferreeksen">
+                    <div class="category-icon">🔢</div>
+                    <h3>Cijferreeksen</h3>
+                    <p>Ontdek het patroon en vul het juiste getal in</p>
+                    <span class="category-count" id="count-cijferreeksen"></span>
+                </button>
+                <button class="category-card" data-test="syllogismen">
+                    <div class="category-icon">🧠</div>
+                    <h3>Syllogismen</h3>
+                    <p>Logisch redeneren: klopt de conclusie?</p>
+                    <span class="category-count" id="count-syllogismen"></span>
+                </button>
+                <button class="category-card" data-test="multistimuli">
+                    <div class="category-icon">🎯</div>
+                    <h3>Kleur &amp; Richting Reactie</h3>
+                    <p>Reageer op kleuren en richtingen tegelijk</p>
+                    <span class="category-count" id="count-multistimuli"></span>
+                </button>
+                <button class="category-card" data-test="planning">
+                    <div class="category-icon">📋</div>
+                    <h3>Planning</h3>
+                    <p>Werkschema's onder regels en beperkingen</p>
+                    <span class="category-count" id="count-planning"></span>
+                </button>
+            </div>
+
+            <div class="test-area" id="testArea">
+                <div class="test-header">
+                    <div class="test-info">
+                        <h3 id="testTitle">Technisch Inzicht</h3>
+                        <span class="test-progress" id="testProgress">Vraag 1 / 10</span>
+                    </div>
+                    <div class="test-controls">
+                        <div class="timer-display" id="timerDisplay">
+                            <svg class="timer-svg" viewBox="0 0 36 36">
+                                <path class="timer-bg" d="M18 2.0845 a 15.9155 15.9155 0 0 1 0 31.831 a 15.9155 15.9155 0 0 1 0 -31.831"/>
+                                <path class="timer-fg" id="timerPath" d="M18 2.0845 a 15.9155 15.9155 0 0 1 0 31.831 a 15.9155 15.9155 0 0 1 0 -31.831"/>
+                            </svg>
+                            <span class="timer-text" id="timerText">30</span>
+                        </div>
+                        <span class="test-score" id="testScore">Score: 0</span>
+                        <button class="btn btn-sm btn-outline" id="resetTest">Opnieuw</button>
+                    </div>
+                </div>
+
+                <div class="progress-bar-container">
+                    <div class="progress-bar" id="progressBar" style="width: 0%"></div>
+                </div>
+
+                <div class="test-body" id="testBody">
+                    <div class="question-container" id="questionContainer">
+                        <p class="question-text" id="questionText"></p>
+                        <div class="question-visual" id="questionVisual"></div>
+                        <div class="answers" id="answers"></div>
+                    </div>
+                    <div class="feedback-container hidden" id="feedbackContainer">
+                        <div class="feedback" id="feedback"></div>
+                        <button class="btn btn-primary" id="nextQuestion">Volgende vraag</button>
+                    </div>
+                </div>
+
+                <div class="multistimuli-test hidden" id="multistimuliTest">
+                    <div class="ms-instructions" id="msInstructions">
+                        <h4>Kleur &amp; Richting Reactietest</h4>
+                        <p>Reageer zo snel mogelijk op de stimulus:</p>
+                        <ul>
+                            <li><span class="key-hint key-r">R</span> = Rood</li>
+                            <li><span class="key-hint key-g">G</span> = Groen</li>
+                            <li><span class="key-hint key-b">B</span> = Blauw</li>
+                            <li><span class="key-hint key-left">←</span> = Pijl links</li>
+                            <li><span class="key-hint key-right">→</span> = Pijl rechts</li>
+                        </ul>
+                        <p class="ms-note">Je krijgt een kleur OF een richtingspijl te zien. Druk de juiste toets zo snel mogelijk in.</p>
+                        <button class="btn btn-primary" id="startMultiStimuli">Start test</button>
+                    </div>
+                    <div class="ms-arena hidden" id="msArena">
+                        <div class="ms-stimulus" id="msStimulus"></div>
+                        <div class="ms-feedback" id="msFeedback"></div>
+                    </div>
+                    <div class="ms-results" id="msResults"></div>
+                </div>
+
+                <div class="planning-test hidden" id="planningTest">
+                    <div class="planning-scenario" id="planningScenario"></div>
+                    <div class="planning-grid" id="planningGrid"></div>
+                    <div class="planning-controls">
+                        <button class="btn btn-primary" id="checkPlanning">Controleer antwoord</button>
+                        <button class="btn btn-outline" id="resetPlanning">Reset</button>
+                        <button class="btn btn-outline" id="nextPlanningExercise">Volgende opdracht</button>
+                    </div>
+                    <div class="planning-feedback hidden" id="planningFeedback"></div>
+                </div>
+
+                <div class="test-complete hidden" id="testComplete">
+                    <div class="complete-icon">🎉</div>
+                    <h3>Test voltooid!</h3>
+                    <p class="final-score" id="finalScore"></p>
+                    <div class="score-breakdown" id="scoreBreakdown"></div>
+                    <div class="complete-actions">
+                        <button class="btn btn-primary" id="retryTest">Opnieuw proberen</button>
+                        <button class="btn btn-outline" id="nextTest">Volgende test</button>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="section section-dark" id="resultaten">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-badge">Voortgang</span>
+                <h2>Jouw Scoreprofiel</h2>
+                <p>Bekijk je prestaties per categorie. Scores worden lokaal opgeslagen in je browser.</p>
+            </div>
+
+            <div class="profile-grid" id="profileGrid">
+                <div class="profile-card" data-cat="technisch">
+                    <div class="profile-header">
+                        <span class="profile-icon">⚙️</span>
+                        <h4>Technisch Inzicht</h4>
+                    </div>
+                    <div class="profile-bar-container">
+                        <div class="profile-bar" id="bar-technisch" style="width: 0%"></div>
+                    </div>
+                    <div class="profile-stats">
+                        <span class="profile-pct" id="pct-technisch">—</span>
+                        <span class="profile-indicator" id="ind-technisch"></span>
+                    </div>
+                </div>
+                <div class="profile-card" data-cat="wiskunde">
+                    <div class="profile-header">
+                        <span class="profile-icon">📐</span>
+                        <h4>Wiskunde &amp; Natk.</h4>
+                    </div>
+                    <div class="profile-bar-container">
+                        <div class="profile-bar" id="bar-wiskunde" style="width: 0%"></div>
+                    </div>
+                    <div class="profile-stats">
+                        <span class="profile-pct" id="pct-wiskunde">—</span>
+                        <span class="profile-indicator" id="ind-wiskunde"></span>
+                    </div>
+                </div>
+                <div class="profile-card" data-cat="ruimtelijk">
+                    <div class="profile-header">
+                        <span class="profile-icon">🧊</span>
+                        <h4>Ruimtelijk Inzicht</h4>
+                    </div>
+                    <div class="profile-bar-container">
+                        <div class="profile-bar" id="bar-ruimtelijk" style="width: 0%"></div>
+                    </div>
+                    <div class="profile-stats">
+                        <span class="profile-pct" id="pct-ruimtelijk">—</span>
+                        <span class="profile-indicator" id="ind-ruimtelijk"></span>
+                    </div>
+                </div>
+                <div class="profile-card" data-cat="cijferreeksen">
+                    <div class="profile-header">
+                        <span class="profile-icon">🔢</span>
+                        <h4>Cijferreeksen</h4>
+                    </div>
+                    <div class="profile-bar-container">
+                        <div class="profile-bar" id="bar-cijferreeksen" style="width: 0%"></div>
+                    </div>
+                    <div class="profile-stats">
+                        <span class="profile-pct" id="pct-cijferreeksen">—</span>
+                        <span class="profile-indicator" id="ind-cijferreeksen"></span>
+                    </div>
+                </div>
+                <div class="profile-card" data-cat="syllogismen">
+                    <div class="profile-header">
+                        <span class="profile-icon">🧠</span>
+                        <h4>Syllogismen</h4>
+                    </div>
+                    <div class="profile-bar-container">
+                        <div class="profile-bar" id="bar-syllogismen" style="width: 0%"></div>
+                    </div>
+                    <div class="profile-stats">
+                        <span class="profile-pct" id="pct-syllogismen">—</span>
+                        <span class="profile-indicator" id="ind-syllogismen"></span>
+                    </div>
+                </div>
+                <div class="profile-card" data-cat="multistimuli">
+                    <div class="profile-header">
+                        <span class="profile-icon">🎯</span>
+                        <h4>Kleur &amp; Richting Reactie</h4>
+                    </div>
+                    <div class="profile-bar-container">
+                        <div class="profile-bar" id="bar-multistimuli" style="width: 0%"></div>
+                    </div>
+                    <div class="profile-stats">
+                        <span class="profile-pct" id="pct-multistimuli">—</span>
+                        <span class="profile-indicator" id="ind-multistimuli"></span>
+                    </div>
+                </div>
+                <div class="profile-card" data-cat="planning">
+                    <div class="profile-header">
+                        <span class="profile-icon">📋</span>
+                        <h4>Planning</h4>
+                    </div>
+                    <div class="profile-bar-container">
+                        <div class="profile-bar" id="bar-planning" style="width: 0%"></div>
+                    </div>
+                    <div class="profile-stats">
+                        <span class="profile-pct" id="pct-planning">—</span>
+                        <span class="profile-indicator" id="ind-planning"></span>
+                    </div>
+                </div>
+            </div>
+            <div class="profile-actions">
+                <button class="btn btn-outline btn-sm" id="clearScores">Scores wissen</button>
+            </div>
+            <div class="traffic-legend">
+                <span class="legend-item"><span class="legend-dot dot-red"></span> &lt;50% — Extra oefening nodig</span>
+                <span class="legend-item"><span class="legend-dot dot-yellow"></span> 50-74% — Gemiddeld</span>
+                <span class="legend-item"><span class="legend-dot dot-green"></span> ≥75% — Goed niveau</span>
+            </div>
+        </div>
+    </section>
+
+    <section class="section" id="tips">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-badge">Advies</span>
+                <h2>Voorbereidingstips</h2>
+                <p>Maximaliseer je kansen met deze bewezen strategieën.</p>
+            </div>
+
+            <div class="tips-grid">
+                <div class="tip-card">
+                    <div class="tip-number">01</div>
+                    <h3>Begin vroeg</h3>
+                    <p>Start minimaal 2-3 maanden voor de selectie met oefenen. Regelmatige, korte sessies zijn effectiever dan lange cramsessies.</p>
+                </div>
+                <div class="tip-card">
+                    <div class="tip-number">02</div>
+                    <h3>Oefen dagelijks reactietests</h3>
+                    <p>Reactiesnelheid verbetert aanzienlijk door dagelijks te oefenen. Streef naar consistente tijden onder de 250ms.</p>
+                </div>
+                <div class="tip-card">
+                    <div class="tip-number">03</div>
+                    <h3>Bestudeer basisnatuurkunde</h3>
+                    <p>Focus op mechanica, krachten, druk, hefboomwerking en vloeistofdynamica. Dit vormt de basis van technisch inzicht.</p>
+                </div>
+                <div class="tip-card">
+                    <div class="tip-number">04</div>
+                    <h3>Train je multitasking</h3>
+                    <p>Reactietests met meerdere stimuli vereisen aandachtsverdeling. Oefen door meerdere taken tegelijk te doen: podcast + rekenen, of muziek spelen.</p>
+                </div>
+                <div class="tip-card">
+                    <div class="tip-number">05</div>
+                    <h3>Werk aan ruimtelijk inzicht</h3>
+                    <p>Puzzel met 3D-objecten, speel Tetris, of oefen met het mentaal roteren van vormen. Dit is trainbaar!</p>
+                </div>
+                <div class="tip-card">
+                    <div class="tip-number">06</div>
+                    <h3>Simuleer testomstandigheden</h3>
+                    <p>Oefen onder tijdsdruk en in een stille omgeving. Zo wen je aan de stressfactor van de echte selectie.</p>
+                </div>
+                <div class="tip-card">
+                    <div class="tip-number">07</div>
+                    <h3>Verzorg je gezondheid</h3>
+                    <p>Slaap goed, eet gezond en beweeg voldoende. Fysieke conditie beïnvloedt je cognitieve prestaties direct.</p>
+                </div>
+                <div class="tip-card">
+                    <div class="tip-number">08</div>
+                    <h3>Ken je motivatie</h3>
+                    <p>Bereid een helder verhaal voor over waarom je piloot wilt worden. Authenticiteit scoort beter dan voorbereide antwoorden.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-brand">
+                    <span class="logo-icon">✈</span> SkySelect Prep
+                    <p>Onafhankelijke oefentool voor pilotenselectie-voorbereiding.</p>
+                </div>
+                <div class="footer-disclaimer">
+                    <p><strong>Niet geaffilieerd</strong> met enige vliegschool, luchtvaartmaatschappij
+                    of testuitgever. Alle oefenvragen zijn zelfgemaakte, originele content.
+                    Er is geen auteursrechtelijk beschermd materiaal overgenomen.
+                    Procesinformatie is gebaseerd op algemeen bekende selectiestructuren.</p>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
