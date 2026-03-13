@@ -32,6 +32,7 @@
     --shadow: 0 4px 16px rgba(0,0,0,.08);
     --shadow-lg: 0 8px 32px rgba(0,0,0,.1);
     --shadow-hover: 0 12px 40px rgba(0,0,0,.12);
+    --text-heading: #1a1a2e;
     --transition: .25s ease;
     --font: 'Inter', system-ui, -apple-system, sans-serif;
 }
@@ -57,6 +58,7 @@ body {
 }
 
 .hidden { display: none !important; }
+.disclaimer-banner.dismissed { display: none !important; }
 
 /* ===== DISCLAIMER ===== */
 .disclaimer-banner {
@@ -750,9 +752,18 @@ body {
     color: var(--danger);
 }
 
-.answer-btn.dimmed {
+.answer-btn.dimmed,
+.answer-btn.disabled {
     opacity: .4;
     pointer-events: none;
+}
+
+.answer-btn.timeout-correct {
+    border-color: var(--warning);
+    background: rgba(217,119,6,.08);
+    color: #92400e;
+    opacity: 1;
+    font-weight: 600;
 }
 
 /* ===== FEEDBACK ===== */
@@ -883,7 +894,48 @@ body {
 .ms-feedback.correct { color: var(--success); }
 .ms-feedback.wrong { color: var(--danger); }
 
+.ms-stimulus.waiting {
+    background: var(--bg-section);
+    border: 2px dashed var(--border);
+    color: var(--text-muted);
+    font-size: 3rem;
+    box-shadow: none;
+}
+
+.ms-feedback.info {
+    color: var(--text-muted);
+}
+
 .ms-results { padding: 20px; }
+
+.ms-result-item {
+    background: var(--bg-light);
+    border: 1px solid var(--border);
+    border-radius: var(--radius-sm);
+    padding: 10px;
+    text-align: center;
+}
+
+.ms-result-item.ms-wrong {
+    background: rgba(220,38,38,.05);
+    border-color: rgba(220,38,38,.2);
+}
+
+.ms-time {
+    font-size: 1rem;
+    font-weight: 700;
+    color: var(--text-dark);
+}
+
+.ms-result-item.ms-wrong .ms-time {
+    color: var(--danger);
+}
+
+.ms-label {
+    font-size: .75rem;
+    color: var(--text-muted);
+    margin-top: 2px;
+}
 
 .ms-results-grid {
     display: grid;
@@ -915,16 +967,19 @@ body {
     color: var(--text-dark);
 }
 
-.planning-scenario p { color: var(--text-body); }
+.planning-scenario p { color: var(--text-body); margin-bottom: 10px; }
 
+.planning-scenario ul,
 .planning-scenario .rules-list {
     list-style: none;
     display: flex;
     flex-direction: column;
     gap: 6px;
     margin-top: 10px;
+    margin-bottom: 16px;
 }
 
+.planning-scenario ul li,
 .planning-scenario .rules-list li {
     padding: 8px 14px;
     background: var(--bg-light);
@@ -936,8 +991,71 @@ body {
 
 .planning-grid {
     display: grid;
-    gap: 8px;
+    gap: 0;
     margin-bottom: 20px;
+    border: 1px solid var(--border);
+    border-radius: var(--radius-sm);
+    overflow: hidden;
+}
+
+.planning-cell {
+    padding: 10px 8px;
+    text-align: center;
+    font-size: .82rem;
+    border: 1px solid var(--border);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    min-height: 44px;
+}
+
+.planning-cell.header {
+    background: var(--bg-section);
+    font-weight: 700;
+    color: var(--text-dark);
+    font-size: .78rem;
+}
+
+.planning-cell.task-label {
+    background: var(--bg-light);
+    font-weight: 600;
+    color: var(--text-body);
+    justify-content: flex-start;
+    text-align: left;
+    padding-left: 12px;
+}
+
+.planning-cell.selectable {
+    cursor: pointer;
+    transition: var(--transition);
+    background: var(--bg-white);
+}
+
+.planning-cell.selectable:hover {
+    background: rgba(0,48,130,.04);
+}
+
+.planning-cell.selected {
+    background: rgba(0,48,130,.1);
+    color: var(--primary);
+    font-weight: 700;
+    font-size: 1.1rem;
+}
+
+.planning-cell.correct-cell {
+    background: rgba(22,163,74,.12);
+    color: var(--success);
+    font-weight: 700;
+    font-size: 1.1rem;
+    pointer-events: none;
+}
+
+.planning-cell.wrong-cell {
+    background: rgba(220,38,38,.08);
+    color: var(--danger);
+    font-weight: 700;
+    font-size: 1.1rem;
+    pointer-events: none;
 }
 
 .planning-slot {
@@ -1049,9 +1167,24 @@ body {
     transition: width .6s ease;
 }
 
-.score-bar-fill.fill-correct { background: var(--success); }
-.score-bar-fill.fill-wrong { background: var(--danger); }
-.score-bar-fill.fill-timeout { background: var(--warning); }
+.score-bar-fill.fill-correct, .score-bar-fill.green { background: var(--success); }
+.score-bar-fill.fill-wrong, .score-bar-fill.red { background: var(--danger); }
+.score-bar-fill.fill-timeout, .score-bar-fill.yellow { background: var(--warning); }
+
+.score-bar-label {
+    font-size: .85rem;
+    font-weight: 600;
+    color: var(--text-body);
+    min-width: 100px;
+}
+
+.score-bar-value {
+    font-size: .85rem;
+    font-weight: 700;
+    color: var(--text-dark);
+    min-width: 40px;
+    text-align: right;
+}
 
 .complete-actions {
     display: flex;
@@ -1113,9 +1246,9 @@ body {
     transition: width .6s ease, background .3s ease;
 }
 
-.profile-bar.level-red { background: var(--danger); }
-.profile-bar.level-yellow { background: var(--warning); }
-.profile-bar.level-green { background: var(--success); }
+.profile-bar.level-red, .profile-bar.red { background: var(--danger); }
+.profile-bar.level-yellow, .profile-bar.yellow { background: var(--warning); }
+.profile-bar.level-green, .profile-bar.green { background: var(--success); }
 
 .profile-stats {
     display: flex;
@@ -1136,9 +1269,9 @@ body {
     background: var(--border);
 }
 
-.profile-indicator.ind-red { background: var(--danger); }
-.profile-indicator.ind-yellow { background: var(--warning); }
-.profile-indicator.ind-green { background: var(--success); }
+.profile-indicator.ind-red, .profile-indicator.red { background: var(--danger); }
+.profile-indicator.ind-yellow, .profile-indicator.yellow { background: var(--warning); }
+.profile-indicator.ind-green, .profile-indicator.green { background: var(--success); }
 
 .profile-actions {
     text-align: center;
